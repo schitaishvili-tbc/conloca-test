@@ -1,5 +1,5 @@
 # build output
-# dist/ — not ignored so conloca.app can read the CMS editor registration
+dist/
 # generated types
 .astro/
 
