@@ -1,16 +1,15 @@
 import type { Config } from '@puckeditor/core';
+import { Heading } from './components/puck/Heading';
+import { Text } from './components/puck/Text';
+import { Flex } from './components/puck/Flex';
+import { Grid } from './components/puck/Grid';
 
 const config: Config = {
   components: {
-    Heading: {
-      fields: {
-        text: { type: 'text' },
-      },
-      defaultProps: {
-        text: 'Hello, World!',
-      },
-      render: ({ text }) => <h1>{text}</h1>,
-    },
+    Heading,
+    Text,
+    Flex,
+    Grid,
   },
 };
 

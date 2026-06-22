@@ -13,6 +13,8 @@ export default defineConfig({
     conlocaCMS({
       contentRoot: './content',
       puckConfigPath: './src/puck.config.tsx',
+      schemasPath: './src/schemas/data.ts',
+      routing: true,
     }),
   ],
 });
