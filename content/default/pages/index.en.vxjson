@@ -1,0 +1,179 @@
+{
+	"created": "2026-06-22T21:00:04.085Z",
+	"id": "vx-Jpt_Ji_N",
+	"meta": {
+		"description": "Conloca — the file-based visual CMS for Astro sites.",
+		"pathname": "/",
+		"title": "Home"
+	},
+	"modified": "2026-06-22T21:00:04.085Z",
+	"type": "puck",
+	"content": {
+		"puckData": {
+			"content": [
+				{
+					"props": {
+						"align": "center",
+						"id": "Heading-hero-title",
+						"layout": {
+							"grow": false,
+							"padding": "80px",
+							"spanCol": 1,
+							"spanRow": 1
+						},
+						"level": "1",
+						"size": "xxxl",
+						"text": "Build Websites Faster with Conloca"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "center",
+						"color": "muted",
+						"id": "Text-hero-sub",
+						"layout": {
+							"padding": "0px"
+						},
+						"size": "m",
+						"text": "The file-based visual CMS for Astro sites. Edit content visually, store everything in git. No database, no vendor lock-in."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"gap": 32,
+						"id": "Grid-features",
+						"items": [
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-f1-title",
+									"layout": {
+										"padding": "16px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Visual Editing"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-f2-title",
+									"layout": {
+										"padding": "16px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Git-Based Storage"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-f3-title",
+									"layout": {
+										"padding": "16px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Astro Native"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-f1-desc",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Drag-and-drop page builder powered by Puck. See your changes instantly with live preview."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-f2-desc",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "All content stored as VXJSON files in your repository. Version-controlled alongside your code."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-f3-desc",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Integrates as an Astro plugin. Works with any Astro SSR site, no migration needed."
+								},
+								"type": "Text"
+							}
+						],
+						"layout": {
+							"padding": "64px"
+						},
+						"numColumns": 3
+					},
+					"type": "Grid"
+				},
+				{
+					"props": {
+						"align": "center",
+						"id": "Heading-cta-title",
+						"layout": {
+							"padding": "64px"
+						},
+						"level": "2",
+						"size": "xl",
+						"text": "Ready to get started?"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "center",
+						"color": "muted",
+						"id": "Text-cta-desc",
+						"layout": {
+							"padding": "0px"
+						},
+						"size": "m",
+						"text": "Install Conloca in minutes. Open source, free forever. Your content, your repository, your rules."
+					},
+					"type": "Text"
+				}
+			],
+			"root": {
+				"props": {}
+			},
+			"zones": {}
+		}
+	}
+}

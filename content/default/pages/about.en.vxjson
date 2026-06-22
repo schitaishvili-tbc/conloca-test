@@ -1,0 +1,175 @@
+{
+	"created": "2026-06-22T21:00:23.221Z",
+	"id": "vx-I0LU9yuQ",
+	"meta": {
+		"description": "Learn about the Conloca team and our mission to make content editing simple.",
+		"pathname": "/about",
+		"title": "About"
+	},
+	"modified": "2026-06-22T21:00:23.221Z",
+	"type": "puck",
+	"content": {
+		"puckData": {
+			"content": [
+				{
+					"props": {
+						"align": "center",
+						"id": "Heading-about-title",
+						"layout": {
+							"padding": "64px"
+						},
+						"level": "1",
+						"size": "xxl",
+						"text": "About Conloca"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "left",
+						"color": "default",
+						"id": "Text-about-p1",
+						"layout": {
+							"padding": "0px"
+						},
+						"maxWidth": "720px",
+						"size": "m",
+						"text": "Conloca was built for developers who want the convenience of a visual CMS without giving up control of their content. We believe content should live in your repository, versioned alongside your code."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"align": "left",
+						"color": "muted",
+						"id": "Text-about-p2",
+						"layout": {
+							"padding": "16px"
+						},
+						"maxWidth": "720px",
+						"size": "m",
+						"text": "No databases, no SaaS lock-in, no surprise pricing. Just files, git, and a beautiful editing experience built on top of Puck and Astro."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"align": "left",
+						"id": "Heading-mission",
+						"layout": {
+							"padding": "48px"
+						},
+						"level": "2",
+						"size": "xl",
+						"text": "Our Mission"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "left",
+						"color": "default",
+						"id": "Text-mission",
+						"layout": {
+							"padding": "0px"
+						},
+						"maxWidth": "720px",
+						"size": "m",
+						"text": "Make visual content editing a first-class experience for Astro developers — without sacrificing the developer workflow that makes Astro great."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"align": "left",
+						"id": "Heading-team",
+						"layout": {
+							"padding": "48px"
+						},
+						"level": "2",
+						"size": "xl",
+						"text": "The Team"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"gap": 40,
+						"id": "Grid-team",
+						"items": [
+							{
+								"props": {
+									"align": "left",
+									"id": "Heading-team-jane",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "3",
+									"size": "m",
+									"text": "Jane Doe — Co-founder & CEO"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "left",
+									"id": "Heading-team-john",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "3",
+									"size": "m",
+									"text": "John Smith — Co-founder & CTO"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-team-jane",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Former front-end lead at a content-heavy agency. Frustrated by headless CMS complexity, Jane decided to build something better."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-team-john",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Open-source contributor and Astro enthusiast. John architected the file-based content engine and the Puck integration."
+								},
+								"type": "Text"
+							}
+						],
+						"layout": {
+							"padding": "0px"
+						},
+						"numColumns": 2
+					},
+					"type": "Grid"
+				}
+			],
+			"root": {
+				"props": {}
+			},
+			"zones": {}
+		}
+	}
+}

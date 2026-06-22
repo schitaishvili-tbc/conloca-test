@@ -1,0 +1,189 @@
+{
+	"created": "2026-06-22T21:01:01.851Z",
+	"id": "vx-Wx92l3gd",
+	"meta": {
+		"description": "Simple, transparent pricing for every team size.",
+		"pathname": "/pricing",
+		"title": "Pricing"
+	},
+	"modified": "2026-06-22T21:01:01.851Z",
+	"type": "puck",
+	"content": {
+		"puckData": {
+			"content": [
+				{
+					"props": {
+						"align": "center",
+						"id": "Heading-pricing-title",
+						"layout": {
+							"padding": "64px"
+						},
+						"level": "1",
+						"size": "xxl",
+						"text": "Simple, Transparent Pricing"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "center",
+						"color": "muted",
+						"id": "Text-pricing-sub",
+						"layout": {
+							"padding": "0px"
+						},
+						"size": "m",
+						"text": "Start for free. Upgrade when your team is ready. No surprise bills."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"direction": "row",
+						"gap": 32,
+						"id": "Flex-plans",
+						"items": [
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-plan-free",
+									"layout": {
+										"grow": false,
+										"padding": "24px"
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Free"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-plan-pro",
+									"layout": {
+										"grow": false,
+										"padding": "24px"
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Pro"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"id": "Heading-plan-enterprise",
+									"layout": {
+										"grow": false,
+										"padding": "24px"
+									},
+									"level": "2",
+									"size": "l",
+									"text": "Enterprise"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "default",
+									"id": "Text-plan-free-price",
+									"layout": {
+										"grow": false,
+										"padding": "0px"
+									},
+									"size": "m",
+									"text": "$0 / month"
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "default",
+									"id": "Text-plan-pro-price",
+									"layout": {
+										"grow": false,
+										"padding": "0px"
+									},
+									"size": "m",
+									"text": "$29 / month"
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "default",
+									"id": "Text-plan-enterprise-price",
+									"layout": {
+										"grow": false,
+										"padding": "0px"
+									},
+									"size": "m",
+									"text": "Custom pricing"
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-plan-free-desc",
+									"layout": {
+										"grow": false,
+										"padding": "8px"
+									},
+									"size": "s",
+									"text": "Open source, self-hosted. Unlimited pages, unlimited editors. Community support."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-plan-pro-desc",
+									"layout": {
+										"grow": false,
+										"padding": "8px"
+									},
+									"size": "s",
+									"text": "Everything in Free plus team roles, media library, scheduling, and priority email support."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "center",
+									"color": "muted",
+									"id": "Text-plan-enterprise-desc",
+									"layout": {
+										"grow": false,
+										"padding": "8px"
+									},
+									"size": "s",
+									"text": "Custom SLA, dedicated onboarding, SSO, audit logs, and a dedicated Slack channel."
+								},
+								"type": "Text"
+							}
+						],
+						"justifyContent": "center",
+						"layout": {
+							"grow": false,
+							"padding": "64px"
+						},
+						"wrap": "wrap"
+					},
+					"type": "Flex"
+				}
+			],
+			"root": {
+				"props": {}
+			},
+			"zones": {}
+		}
+	}
+}

@@ -1,0 +1,195 @@
+{
+	"created": "2026-06-22T21:00:43.819Z",
+	"id": "vx--3C3hxFu",
+	"meta": {
+		"description": "Tutorials, updates, and deep dives from the Conloca team.",
+		"pathname": "/blog",
+		"title": "Blog"
+	},
+	"modified": "2026-06-22T21:00:43.819Z",
+	"type": "puck",
+	"content": {
+		"puckData": {
+			"content": [
+				{
+					"props": {
+						"align": "center",
+						"id": "Heading-blog-title",
+						"layout": {
+							"padding": "64px"
+						},
+						"level": "1",
+						"size": "xxl",
+						"text": "Blog"
+					},
+					"type": "Heading"
+				},
+				{
+					"props": {
+						"align": "center",
+						"color": "muted",
+						"id": "Text-blog-intro",
+						"layout": {
+							"padding": "0px"
+						},
+						"size": "m",
+						"text": "Tutorials, release notes, and deep dives on file-based CMS, Astro, and the Puck visual editor."
+					},
+					"type": "Text"
+				},
+				{
+					"props": {
+						"gap": 40,
+						"id": "Grid-posts",
+						"items": [
+							{
+								"props": {
+									"align": "left",
+									"id": "Heading-post1-title",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "m",
+									"text": "Introducing Conloca CMS"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "left",
+									"id": "Heading-post2-title",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "m",
+									"text": "Building with Puck and Astro"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "left",
+									"id": "Heading-post3-title",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"level": "2",
+									"size": "m",
+									"text": "Content as Code: Why It Matters"
+								},
+								"type": "Heading"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post1-excerpt",
+									"layout": {
+										"padding": "8px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Today we're releasing the first public version of Conloca. Learn how it works, what problems it solves, and how to get started."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post2-excerpt",
+									"layout": {
+										"padding": "8px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "A walkthrough of creating custom Puck components that integrate with Conloca's layout system, slots, and content routing."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post3-excerpt",
+									"layout": {
+										"padding": "8px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "Storing content as git-tracked files isn't just a technical choice — it changes how teams collaborate, review, and ship content."
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post1-date",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "June 1, 2026"
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post2-date",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "June 10, 2026"
+								},
+								"type": "Text"
+							},
+							{
+								"props": {
+									"align": "left",
+									"color": "muted",
+									"id": "Text-post3-date",
+									"layout": {
+										"padding": "0px",
+										"spanCol": 1,
+										"spanRow": 1
+									},
+									"size": "s",
+									"text": "June 18, 2026"
+								},
+								"type": "Text"
+							}
+						],
+						"layout": {
+							"padding": "64px"
+						},
+						"numColumns": 3
+					},
+					"type": "Grid"
+				}
+			],
+			"root": {
+				"props": {}
+			},
+			"zones": {}
+		}
+	}
+}
