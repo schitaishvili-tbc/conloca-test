@@ -6,7 +6,7 @@
 		"pathname": "/contact",
 		"title": "Contact"
 	},
-	"modified": "2026-06-22T21:01:29.894Z",
+	"modified": "2026-06-22T22:24:06.323Z",
 	"type": "puck",
 	"content": {
 		"puckData": {
@@ -34,7 +34,7 @@
 						},
 						"maxWidth": "600px",
 						"size": "m",
-						"text": "Have a question, a bug report, or just want to say hello? We'd love to hear from you."
+						"text": "Have a question, a bug qeawwr, or just want to say hello? We'd love to hear from you."
 					},
 					"type": "Text"
 				},
@@ -144,7 +144,8 @@
 				}
 			],
 			"root": {
-				"props": {}
+				"props": {},
+				"type": "root"
 			},
 			"zones": {}
 		}

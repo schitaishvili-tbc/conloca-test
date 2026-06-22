@@ -1,0 +1,16 @@
+{
+	"created": "2026-06-22T22:40:30.811Z",
+	"id": "vx-TK9DG76G",
+	"meta": {
+		"title": "Test"
+	},
+	"modified": "2026-06-22T22:40:30.811Z",
+	"type": "puck",
+	"content": {
+		"puckData": {
+			"content": [],
+			"root": {},
+			"zones": {}
+		}
+	}
+}
